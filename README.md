@@ -79,8 +79,6 @@ The investigation revealed that the intern's deployment had multiple security co
 
 
 ## What broke / what surprised me
-This is where I would keep your personal experience. It makes your report more believable.
-
 I initially struggled to understand the URL inside the intern's notes and why it was important. It took some investigation to understand how publicly accessible resources could create an entry point for attackers.
 
 What surprised me was how a seemingly small configuration mistake could create a much larger security risk.
