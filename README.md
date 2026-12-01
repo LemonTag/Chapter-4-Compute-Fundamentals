@@ -27,12 +27,27 @@ I have experience moderating Twitch streams, where I've had to block people who 
 
 ## Scenario
 2 to 3 sentences. What was the situation and what question did the investigation answer? Frame it like a work ticket, not homework.
+A intern shipped a new notification service on a Friday when everyone mostly went home. We have to go in and review it against the production before the service is  deployed.
 
 ## Environment
 One list: platform, services, tools, access level. Honest framing: "live multi-user Azure training tenant, Reader access."
+Live multi-user Azure training tenant Platform: Microsoft Azure Environment: Live multi-user Azure training tenant Service: Azure Portal Tools: Azure Portal, Azure Active Directory (Microsoft Entra ID) Access Level: Reader access
 
 ## Investigation
 The core. Numbered steps IN YOUR OWN WORDS: what you looked at, what you found, what you concluded at each step. 6 to 12 screenshots of meaningful moments (portal views, query results, before/after).
+I'll be using the the review route to find what the intern did wrong.
+I went in the func-inter-notify and I see that the location is all the way in Australia East
+<img width="1400" height="434" alt="Screenshot 2026-11-30 182229" src="https://github.com/user-attachments/assets/bca12976-b2ee-49b6-bea5-d4d0ed2c5eda" />
+
+After finding the where the intern posted it but now I'm seeing that there was no identity of this intern so I'm now looking up who this person is. I went into the identity and found the production app they were using. 
+<img width="1630" height="430" alt="Screenshot 2026-11-30 184554" src="https://github.com/user-attachments/assets/bbf4f368-2483-4a05-9c49-37f71ce9752c" />
+
+
+
+
+
+
+
 
 ## What broke / what surprised me
 The most credible section in the document. Dead ends, wrong guesses, the thing that took an hour. Employers know real work is messy. This section separates you from certificate collectors.
