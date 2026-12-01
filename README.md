@@ -36,8 +36,6 @@ Tools: Azure Portal
 Access Level: Reader access
 
 ## Investigation
-The core. Numbered steps IN YOUR OWN WORDS: what you looked at, what you found, what you concluded at each step. 6 to 12 screenshots of meaningful moments (portal views, query results, before/after).
-
 Step 1 – Review the Function App location
 I started by opening the intern's Function App, func-intern-notify, and reviewing its configuration.
 I discovered that the application was deployed in Australia East rather than the expected production region.
