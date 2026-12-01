@@ -79,35 +79,35 @@ The investigation revealed that the intern's deployment had multiple security co
 
 
 ## What broke / what surprised me
-I initially struggled to understand the URL inside the intern's notes and why it was important. It took some investigation to understand how publicly accessible resources could create an entry point for attackers.
+-I initially struggled to understand the URL inside the intern's notes and why it was important. It took some investigation to understand how publicly accessible resources could create an entry point for attackers.
 
-What surprised me was how a seemingly small configuration mistake could create a much larger security risk.
+-What surprised me was how a seemingly small configuration mistake could create a much larger security risk.
 
-I also realized that allowing access by default without considering whether it is necessary can create opportunities for unauthorized users to access company resources.
+-I also realized that allowing access by default without considering whether it is necessary can create opportunities for unauthorized users to access company resources.
 
-Another thing this investigation made me think about was the importance of access management and Privileged Identity Management (PIM).
+-Another thing this investigation made me think about was the importance of access management and Privileged Identity Management (PIM).
 
-Without appropriate access controls, approval processes, and oversight, someone could accidentally deploy an insecure resource. PIM helps organizations manage privileged access by allowing eligible users to activate elevated permissions when needed instead of permanently holding those permissions.
+-Without appropriate access controls, approval processes, and oversight, someone could accidentally deploy an insecure resource. PIM helps organizations manage privileged access by allowing eligible users to activate elevated permissions when needed instead of permanently holding those permissions.
 
 
 ## Findings and recommendations
-Implement a deployment review process requiring security approval before production releases.
+-Implement a deployment review process requiring security approval before production releases.
 
-Use Azure Policy to audit or deny deployments that violate organizational security requirements.
+-Use Azure Policy to audit or deny deployments that violate organizational security requirements.
 
-Implement PIM and role-based access control (RBAC) to limit permanent privileged access.
+-Implement PIM and role-based access control (RBAC) to limit permanent privileged access.
 
 
 ## What I learned
-Public exposure: I learned how publicly accessible storage resources can expose information to unauthorized users.
+-Public exposure: I learned how publicly accessible storage resources can expose information to unauthorized users.
 
-Azure networking: I learned where to find the Function App's public network access settings and why they matter.
+-Azure networking: I learned where to find the Function App's public network access settings and why they matter.
 
-Identity management: I learned why application identities and permissions need to be reviewed before deployment.
+-Identity management: I learned why application identities and permissions need to be reviewed before deployment.
 
-Least privilege: I learned that resources should only have the access they actually need.
+-Least privilege: I learned that resources should only have the access they actually need.
 
-Deployment reviews: I learned that I should compare a new deployment against the existing production configuration before approving it.
+-Deployment reviews: I learned that I should compare a new deployment against the existing production configuration before approving it.
 
 
 
