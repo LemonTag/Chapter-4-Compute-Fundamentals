@@ -92,15 +92,21 @@ Without appropriate access controls, approval processes, and oversight, someone 
 
 ## Findings and recommendations
 Implement a deployment review process requiring security approval before production releases.
+
 Use Azure Policy to audit or deny deployments that violate organizational security requirements.
+
 Implement PIM and role-based access control (RBAC) to limit permanent privileged access.
 
 
 ## What I learned
 Public exposure: I learned how publicly accessible storage resources can expose information to unauthorized users.
+
 Azure networking: I learned where to find the Function App's public network access settings and why they matter.
+
 Identity management: I learned why application identities and permissions need to be reviewed before deployment.
+
 Least privilege: I learned that resources should only have the access they actually need.
+
 Deployment reviews: I learned that I should compare a new deployment against the existing production configuration before approving it.
 
 
